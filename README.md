@@ -24,7 +24,7 @@
 # 💼 Experience
 
 ### 👨‍💻 Software Engineering Specialist - SDE 
-Dassault Systèmes | Jan 2022 – Present | Pune  
+<i> Dassault Systèmes Global Services </i> | April 2024 – Present | Pune  
 
 <ul>
 <li>✨ Led full-stack architecture and development of enterprise migration tools using <b>ReactJS, ASP.NET Core, and Java</b>, improving delivery efficiency by <b>30–60%</b>.</li>
@@ -37,13 +37,13 @@ Dassault Systèmes | Jan 2022 – Present | Pune
 
 <li>👥 Mentored developers, conducted code reviews, and collaborated with global stakeholders to deliver scalable enterprise solutions.</li>
 
-<li>💻 Tech Stack: `C#` `.NET` `Java` `ReactJS` `Python Dash` `ML.NET` `SQL Server` `REST APIs` `AWS`</li>
+  💻 Tech Stack: `C#` `.NET` `Java` `ReactJS` `Python Dash` `ML.NET` `SQL Server` `REST APIs` `AWS`
 </ul>
 
 <hr style="border:0.5px solid #30363d;">
 
 ### 🛠 Software Engineering Associate  
-Dassault Systèmes | May 2023 – Apr 2024 | Pune  
+<i> Dassault Systèmes Global Services </i> | May 2023 – Apr 2024 | Pune  
 
 <ul>
 <li>📂 Delivered end-to-end migration of <b>150K+ DraftSight files</b> using C#.NET automation with <b>zero post-delivery defects</b>.</li>
@@ -54,13 +54,13 @@ Dassault Systèmes | May 2023 – Apr 2024 | Pune
 
 <li>☁ Developed a generic EPDM extraction and validation framework using <b>LINQ and EPDM APIs</b> to ensure migration readiness.</li>
 
-<li>💻 Tech Stack: `C#.NET` `MongoDB` `ActiveMQ` `EPDM APIs` `LINQ` `CI/CD` `SSMS`</li>
+💻 Tech Stack: `C#.NET` `MongoDB` `ActiveMQ` `EPDM APIs` `LINQ` `CI/CD` `SSMS`
 </ul>
 
 <hr style="border:0.5px solid #30363d;">
 
 ### 🔧 Apprentice Software Engineer  
-Dassault Systèmes | Jan 2022 – Apr 2023 | Pune  
+<i> Dassault Systèmes Global Services </i> | Jan 2022 – Apr 2023 | Pune  
 
 <ul>
 <li>📐 Built a <b>Java-based CATIA Structure Analyzer</b> to evaluate assembly references, metadata, and relationships.</li>
@@ -69,8 +69,15 @@ Dassault Systèmes | Jan 2022 – Apr 2023 | Pune
 
 <li>🛠 Developed automation scripts supporting CAD migration workflows and debugging processes.</li>
 
-<li>💻 Tech Stack: `Java` `CATIA APIs` `CAD Automation` `Data Migration`</li>
+💻 Tech Stack: `Java` `CATIA APIs` `CAD Automation` `Data Migration`
 </ul>
+
+<hr style="border:0.5px solid #30363d;">
+
+## 🎓 Education
+
+### 🎓 B.Tech – Computer Science & Engineering  
+<i>SVERI's College of Engineering </i>| 2017 – 2021  | 9.2 CGPA | <b> Percentage: </b> 82%
 
 <hr style="border:0.5px solid #30363d;">
 
