@@ -93,18 +93,18 @@ Dassault Systèmes | Jan 2022 – Apr 2023 | Pune
 ## 🌐 Connect With Me
 
 <p>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/puneetsawhaney02">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 </p>
 
 <p>
-<a href="https://github.com/YOUR_GITHUB">
+<a href="https://github.com/puneetSawhaney">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 <p>
-<a href="https://leetcode.com/YOUR_LEETCODE">
+<!--<a href="https://leetcode.com/YOUR_LEETCODE">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 </p>
@@ -112,7 +112,7 @@ Dassault Systèmes | Jan 2022 – Apr 2023 | Pune
 <a href="https://hackerrank.com/YOUR_HACKERRANK">
 <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 </a>
-</p> 
+</p> -->
 
 <hr style="border:0.5px solid #30363d;">
 
