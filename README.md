@@ -5,7 +5,7 @@
 📍 Pune, India |
 📧 puneetsawhney63@email.com | 
 <!--📞 +91 7006326775 | -->
-💻 React • .NET • Java • System Design
+💻 React • .NET • Java 
 </p>
 
 <hr style="border:0.5px solid #30363d;">
